@@ -70,7 +70,7 @@ var (
 				Name:    "gemini-model",
 				Usage:   "Gemini model used by the chat handler",
 				EnvVars: []string{"GEMINI_MODEL"},
-				Value:   "gemini-3.5-flash",
+				Value:   "gemini-4-hydrogen",
 			},
 			&cli.StringFlag{
 				Name:    "founder-subject",

@@ -58,7 +58,7 @@ var Command = &cli.Command{
 			Name:    "model",
 			Usage:   "Gemini model to use",
 			EnvVars: []string{"GEMINI_MODEL"},
-			Value:   "gemini-3.5-flash",
+			Value:   "gemini-4-hydrogen",
 		},
 		&cli.BoolFlag{
 			Name:  "all",

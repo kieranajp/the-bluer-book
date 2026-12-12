@@ -47,7 +47,7 @@ monitoring:
 
 gemini:
   # Gemini model used by the chat handler and the tag-recipes job.
-  model: "gemini-3.5-flash"
+  model: "gemini-4-hydrogen"
 
 secretName: bluer-book-secrets
 
